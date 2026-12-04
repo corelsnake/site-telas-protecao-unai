@@ -1,0 +1,17 @@
+SITE TELAS DE PROTECAO UNAI - PREVIA V2
+
+VER: de dois cliques em site/index.html (funciona offline, todas as paginas).
+
+FOTOS: a previa usa as 3 fotos de referencia enviadas, so para visualizar.
+  Elas NAO sao do instalador e nao entram no site final.
+  Coloque as fotos reais em site/assets/fotos/ (e tambem em fonte/estatico/assets/fotos/)
+  com os nomes listados em site/assets/fotos/LEIA-ME.txt.
+
+EDITAR: textos, numero do WhatsApp, duvidas, cores e malhas ficam em fonte/conteudo.mjs.
+  Depois, na pasta fonte, rode:  node gerar.mjs ../site
+
+PUBLICAR (GitHub / Cloudflare Pages): em conteudo.mjs troque modoPrevia para false,
+  ajuste whatsapp, nome e url, rode node gerar.mjs ../site e publique a pasta site.
+
+CONFIRMAR ANTES: numero real do WhatsApp, nome e dominio, textos das malhas,
+  garantia (7 anos no material), respostas das duvidas e a pagina de piscina.

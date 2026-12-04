@@ -1,0 +1,14 @@
+Coloque aqui as fotos reais, com EXATAMENTE estes nomes (JPG, de preferência 1600 px de largura e até 300 KB cada).
+Assim que o arquivo existir, ele substitui a foto provisória da prévia.
+
+hero-sacada.jpg  ->  Sacada de apartamento com a rede instalada (foto grande do topo)
+hero-janela.jpg  ->  Janela com a rede instalada, de perto (foto pequena do topo)
+sacada-aberta.jpg  ->  Sacada de apartamento com a rede instalada
+janela-aberta.jpg  ->  Janela com a tela de proteção instalada
+crianca-janela.jpg  ->  Janela de quarto infantil com a rede instalada
+gato-janela.jpg  ->  Janela ou varanda com rede para gatos instalada
+quintal-lateral.jpg  ->  Lateral de quintal fechada com rede de proteção
+piscina.jpg  ->  Piscina com a rede de proteção instalada
+trabalho1.jpg  ->  Trabalho: Sacada de apartamento
+trabalho2.jpg  ->  Trabalho: Janela de quarto para gato
+trabalho3.jpg  ->  Trabalho: Janelas de fachada
